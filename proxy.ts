@@ -38,6 +38,7 @@ export async function proxy(req: NextRequest) {
     "/api/display",
     "/api/cron",
     "/api/ping",
+    "/api/company",
   ];
   const isPublic = publicPaths.some((p) => pathname.startsWith(p));
 
