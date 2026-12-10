@@ -1,4 +1,4 @@
-export const TRIAL_PERIOD_DAYS = 14;
+export const TRIAL_PERIOD_DAYS = 3;
 export const PAID_SUBSCRIPTION_DAYS = 30;
 
 export function dateAfterDays(days: number) {

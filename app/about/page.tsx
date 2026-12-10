@@ -440,7 +440,7 @@ export default function AboutPage() {
           <div style={{ textAlign: "center", marginBottom: 64 }}>
             <span className="section-tag">الأسعار</span>
             <h2 style={{ fontSize: "clamp(28px,3.5vw,46px)", fontWeight: 900, color: "var(--navy)", marginBottom: 14 }}>اختر الباقة المناسبة</h2>
-            <p style={{ color: "var(--gray)", fontSize: 16 }}>كل الباقات تبدأ بـ <strong style={{ color: "var(--teal)" }}>14 يوم تجريبي مجاني</strong> — بدون بطاقة ائتمان</p>
+            <p style={{ color: "var(--gray)", fontSize: 16 }}>كل الباقات تبدأ بـ <strong style={{ color: "var(--teal)" }}>3 أيام تجربة مجانية</strong> — بدون بطاقة ائتمان</p>
           </div>
 
           {/* Trial banner */}
@@ -448,7 +448,7 @@ export default function AboutPage() {
             <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
               <span style={{ fontSize: 36 }}>🎁</span>
               <div>
-                <div style={{ fontWeight: 900, fontSize: 18, color: "var(--navy)" }}>فترة تجريبية مجانية — 14 يوم كاملة</div>
+                <div style={{ fontWeight: 900, fontSize: 18, color: "var(--navy)" }}>فترة تجريبية مجانية — 3 أيام كاملة</div>
                 <div style={{ color: "var(--gray)", fontSize: 14, marginTop: 4 }}>وصول كامل لكل الميزات. لا التزام. لا بطاقة ائتمان.</div>
               </div>
             </div>

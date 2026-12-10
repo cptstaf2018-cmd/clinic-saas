@@ -1,4 +1,4 @@
-const REGULAR_TRIAL_DAYS = 14; // keep equal to TRIAL_PERIOD_DAYS in subscription-durations.ts
+const REGULAR_TRIAL_DAYS = 3; // keep equal to TRIAL_PERIOD_DAYS in subscription-durations.ts
 
 /**
  * Launch offer: every account is free, with every feature, until the end of 2026
